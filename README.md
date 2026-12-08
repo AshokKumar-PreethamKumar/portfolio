@@ -161,7 +161,7 @@ Upload to GitHub Pages for free hosting.
 ```
 
 ## OUTPUT
-![alt text](<../Screenshot 2026-10-27 134317.png>)
+<img width="1920" height="1140" alt="Screenshot 2026-12-08 104404" src="https://github.com/user-attachments/assets/fa928057-c465-4397-a305-c8bfc825f876" />
 
 ## RESULT
 The program for creating Portfolio using HTML and CSS is executed successfully.
